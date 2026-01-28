@@ -1,0 +1,17 @@
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="70dp"
+    android:viewportWidth="200"
+    android:viewportHeight="70"
+    android:autoMirrored="true">
+    <group>
+        <clip-path
+            android:pathData="M30 0H170C186.569 0 200 13.4315 200 30V40C200 56.5685 186.569 70 170 70H30C13.4315 70 0 56.5685 0 40V30C0 13.4315 13.4315 0 30 0Z"
+            />
+        <path
+            android:pathData="M0 0V70H200V0"
+            android:fillColor="#806ADED8"
+            />
+    </group>
+</vector>

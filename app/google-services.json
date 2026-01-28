@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "757706878546",
+    "firebase_url": "https://home4u-83b57-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "home4u-83b57",
+    "storage_bucket": "home4u-83b57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757706878546:android:b9a5a88cbd6e35ad81798b",
+        "android_client_info": {
+          "package_name": "com.example.home4u"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBz3XWSYTbZ4Fg6kGTEL4F2uU_4HKA6r9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="75dp"
+    android:viewportWidth="150"
+    android:viewportHeight="75">
+    <group>
+        <clip-path
+            android:pathData="M30 0H120C136.569 0 150 13.4315 150 30V45C150 61.5685 136.569 75 120 75H30C13.4315 75 0 61.5685 0 45V30C0 13.4315 13.4315 0 30 0Z"
+            />
+        <path
+            android:pathData="M0 0V75H150V0"
+            android:fillColor="#806ADED8"
+            />
+    </group>
+</vector>

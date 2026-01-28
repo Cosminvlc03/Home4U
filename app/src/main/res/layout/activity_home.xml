@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A1B27"
+    tools:context=".HomeActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header_layout"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:background="#EF8411"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/home_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/home_icon_nou"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Home Icon"
+            app:tint="@android:color/white" /> <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/home_icon">
+
+        <Button
+            android:id="@+id/btn_activities"
+            style="@style/HeaderButtonText"
+            android:text="Activities" />
+
+        <Button
+            android:id="@+id/btn_inventory"
+            style="@style/HeaderButtonText"
+            android:text="Inventory"
+            android:layout_marginStart="16dp" />
+
+        <Button
+            android:id="@+id/btn_recipes"
+            style="@style/HeaderButtonText"
+            android:text="Recipes"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"/>
+
+    </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.applandeo.materialcalendarview.CalendarView
+        android:id="@+id/calendarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        app:type="classic"
+
+        app:layout_constraintTop_toBottomOf="@id/header_layout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:headerColor="#1A1B27"
+        app:headerLabelColor="#FFFFFF"
+        app:daysLabelsColor="#FFFFFF"
+        app:pagesColor="#1A1B27"
+        app:abbreviationsBarColor="#1A1B27"
+        app:abbreviationsLabelsColor="#EF8411"
+        app:todayLabelColor="#EF8411"
+        app:selectionColor="#EF8411" />
+
+
+    <View
+        android:id="@+id/footer_view"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:background="#EF8411"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

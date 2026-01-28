@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" package="com.example.home4u">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Home4U"
+        tools:targetApi="31">
+        <activity
+            android:name=".AuthActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".HomeActivity"
+            android:exported="true" />
+        <activity android:name=".AccountActivity"
+            android:exported="false" />
+        <activity android:name=".ActivitiesActivity"
+            android:exported="false" />
+        <activity android:name=".PlanActivity"
+            android:exported="false" />
+        <activity android:name=".RemoveActivity"
+            android:exported="false" />
+        <activity
+            android:name=".InventoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RemoveInventoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddInventoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GroceryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddGroceryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GroceryDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RemoveGroceryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RecipesActivity"
+            android:exported="false" />
+        <activity android:name=".AddRecipeActivity"
+            android:exported="false" />
+        <activity android:name=".RecipeDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RemoveRecipeActivity"
+            android:exported="false" />
+        <activity android:name=".EditGroceryActivity"
+            android:exported="false" />
+        <activity android:name=".EditRecipeActivity"
+            android:exported="false" />
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Home4U</string>
+    <string name="home4u">Home4U</string>
+    <string name="sign_up_log">Email</string>
+    <string name="password_field">Password</string>
+    <string name="sign_in_but">Sign in</string>
+    <string name="sign_up_but">Sign up</string>
+</resources>
